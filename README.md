@@ -42,7 +42,7 @@
 
 <b> 🗄️ Database </b>
 <p> <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" /> </p>
-<p> <img src="https://cdn.worldvectorlogo.com/logos/mongodb-icon-2.svg" height="50px" alt="MongoDB" /> </p>
+<img src="https://cdn.worldvectorlogo.com/logos/mongodb-icon-2.svg" height="50px" alt="MongoDB" /> 
 
 MySQL — Relational database management and SQL queries. <br>
 🔧 Development Tools & Version Control <br>
