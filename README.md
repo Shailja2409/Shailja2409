@@ -40,8 +40,8 @@
   <li> React — Builds reusable UI components and interactive interfaces. </li>
 </ul>
 
-<b> 🗄️ Database </b>
-<p> <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" /> </p>
+<b> 🗄️ Database </b> <br>
+<img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" />
 <img src="https://cdn.worldvectorlogo.com/logos/mongodb-icon-2.svg" height="50px" alt="MongoDB" /> 
 
 MySQL — Relational database management and SQL queries. <br>
