@@ -44,7 +44,8 @@
 <p> <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" /> </p>
 
 MySQL — Relational database management and SQL queries. <br>
-🔧 Development Tools & Version Control
+🔧 Development Tools & Version Control <br>
+MongoDB —  A flexible, scalable NoSQL document database storing data in JSON-like (BSON) format. 
 <p> <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub, Visual Studio Code" /> </p>
 
 <ul>
